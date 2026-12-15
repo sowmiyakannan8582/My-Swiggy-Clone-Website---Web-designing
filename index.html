@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swiggy clone</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="./swiggy.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+</head>
+<body>
+  <nav>
+   <nav class="navbar">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="./imageswiggy/swiggy logo.jpg" alt="Bootstrap" >
+    </a>
+
+    <div class="nav-overflow" data-bs-toggle="nav-overflow">
+  <ul class="nav nav-underline">
+    <li class="nav-item">
+      <a class="nav-link" aria-current="page" href="./index.html">Home</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#restaurant">Restaurants</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#offers">Offers</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="./orders.html">My Orders</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="./login.html">Login</a>
+    </li>
+    <div class="box">
+    <li class="nav-item">
+      <a class="nav-link" href="./register.html">Sign Up</a>
+    </li>
+    </div>
+  </ul>
+</div>
+  </div>
+</nav>
+
+<!-- ===================================================== -->
+<div class="content">
+  <div class="content-details">
+  <h1>Delicious Food Delivered <span> Fast!</span></h1>
+  <h4>Order from your favorite Restaurants <br> and get
+    it delivered at your doorstep.
+  </h4>
+
+  <div class="container-fluid">
+    <form class="d-flex" role="search">
+      <input class="form-control me-2" type="search" placeholder="Search for Restaurants or Food" aria-label="Search"/>
+      <button>
+     <i class="fa-solid fa-magnifying-glass"></i> 
+</button>
+    </form>
+  </div>
+  </div>
+  <div class="content-img">
+    <img src="./imageswiggy/color bg biriyani.jpeg" alt="">
+  </div>
+ </div>
+<!-- ============================================================ -->
+ <div class="food">
+  <div class="food1"><h4>Food Categories</h4>
+  <span><h5>View All</h5><i class="fa-solid fa-arrow-right"></i></span>
+  </div>
+ </div>
+
+<div class="foodcategory">
+<div class="card">
+<img src="imageswiggy/chicken-biryani.webp" class="card-img-top" alt="...">
+<div class="card-body">
+    <p class="card-text">Biriyani</p>
+</div>
+</div>
+
+
+<div class="card">
+<img src="imageswiggy/pizza img 1.jpg" class="card-img-top" alt="...">
+<div class="card-body">
+    <p class="card-text">Pizza</p>
+</div>
+</div>
+
+<div class="card">
+<img src="imageswiggy/burger.avif" class="card-img-top" alt="...">
+<div class="card-body">
+    <p class="card-text">Burger</p>
+</div>
+</div>
+
+<div class="card">
+<img src="imageswiggy/dosa img 1.avif" class="card-img-top" alt="...">
+<div class="card-body">
+    <p class="card-text">Dosa</p>
+</div>
+</div>
+
+<div class="card">
+<img src="imageswiggy/cake rasamalai.webp" class="card-img-top" alt="...">
+<div class="card-body">
+    <p class="card-text">Cake</p>
+</div>
+</div>
+
+<div class="card">
+<img src="imageswiggy/noodles.webp" class="card-img-top" alt="...">
+<div class="card-body">
+    <p class="card-text">Noodles</p>
+</div>
+</div>
+</div>
+
+<!-- =========================================================== -->
+ 
+<div class="head" id="restaurant">
+  <div class="head1"><h4>Popular Restaurants</h4>
+  <span><h5>View All</h5><i class="fa-solid fa-arrow-right"></i></span>
+  </div>
+ </div>
+
+
+ <div class="container1">
+        <div class="con1">
+            <img src="./imageswiggy/biriyani house.avif" alt="Online Classes">
+            <div class="card-content">
+                <h3>Biriyani House</h3>
+                <p><i class="fa-solid fa-star" style="color: gold;"></i>4.4(1k+ratings)</p>
+                <p><i class="fa-regular fa-clock"></i>30-40 Mins</p>
+                <a href="#menu">Order Now</a>
+            </div>
+        </div>
+        <div class="con1">
+            <img src="./imageswiggy/pizza hut.jpg" alt="Scholarship">
+            <div class="card-content">
+                <h3>Pizza Hut</h3>
+                <p><i class="fa-solid fa-star" style="color: gold;"></i>4.3(1k+ratings)</p>
+                <p><i class="fa-regular fa-clock"></i>30-40 Mins</p>
+                <a href="#menu">Order Now</a>
+            </div>
+        </div>
+        <div class="con1">
+            <img src="./imageswiggy/dosa corner.jpg" alt="Books & Library">
+            <div class="card-content">
+                <h3>Dosa Corner</h3>
+                <p><i class="fa-solid fa-star" style="color: gold;"></i>4.5(1k+ratings)</p>
+                <p><i class="fa-regular fa-clock"></i>25-30 Mins</p>
+                <a href="#menu">Order Now</a>
+            </div>
+        </div>
+        <div class="con1">
+            <img src="./imageswiggy/food junction.webp" alt="Trending Courses">
+            <div class="card-content">
+                <h3>Food Junction</h3>
+                <p><i class="fa-solid fa-star" style="color: gold;"></i>4.2(1k+ratings)</p>
+                <p><i class="fa-regular fa-clock"></i>30-40 Mins</p>
+                <a href="#menu">Order Now</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ======================= best selling food ======================= -->
+
+<!-- <div class="page-head">
+    <div class="favmenu">
+        <h1 id="menuTitle">Menu</h1>
+        <p class="m-0">Pick your favourites and add them to the cart.</p>
+    </div>
+</div> -->
+<section id="offers" class="pt-0 d-none">
+    <div class="container12">
+        <h2 class="sec-title">Special offers</h2>
+        <p class="sec-sub">Save more on every order.</p>
+        <div class="row g-4">
+ <div class="col-md-4 reveal">
+    <div class="offer"><h3>50% OFF</h3><p>On your first order up to ₹100</p>
+        <span class="code">FIRST50</span>
+        <i class="fa-solid fa-percent bg"></i>
+    </div>
+</div>
+
+ <div class="col-md-4 reveal">
+    <div class="offer alt"><h3>Free Delivery</h3><p>On all orders above ₹500</p>
+        <span class="code">AUTO APPLIED</span>
+        <i class="fa-solid fa-motorcycle bg"></i>
+    </div>
+</div>
+
+ <div class="col-md-4 reveal">
+    <div class="offer alt2">
+        <h3>₹50 OFF</h3>
+        <p>Weekend treat on orders above ₹399</p>
+        <span class="code">QUICK50</span>
+        <i class="fa-solid fa-gift bg"></i>
+    </div>
+</div>
+</div>
+</div>
+</section>
+
+<div class="page-head" id="menu">
+    <div class="favmenu">
+        <h1 id="menuTitle">Menu</h1>
+        <p>Pick your favourites and add them to the cart.</p>
+    </div>
+</div>
+
+
+<section class="best">
+<div class="best1" data-search="chicken biriyani">
+  <img src="./imageswiggy/chicken-biryani.webp" class="card-img-top" alt="...">
+  <div class="best-body">
+    <h4>chicken Biryani</h4>
+    <p>Rich, spicy biryani with tender , juicy chicken</p>
+    </div>
+    <div class="oneline">
+    <h5><i class="fa-solid fa-indian-rupee-sign"></i>180</h5>
+    <a href="#" role="button" class="btn-solid theme-primary">+Add</a>
+    </div>
+    </div>
+
+
+    <div class="best1" data-search="south indian breakfast idli dosa">
+      <img src="./imageswiggy/south breakfast.webp" class="card-img-top" alt="...">
+  <div class="best-body">
+    <h4 >Breakfast</h4>
+    <p >Authentic South Indian breakfast with delicious traditional flavours</p>
+    </div>
+    <div class="oneline">
+    <h5><i class="fa-solid fa-indian-rupee-sign"></i>150</h5>
+    <a href="#" role="button" class="btn-solid theme-primary">+Add</a>
+    </div>
+    </div>
+
+    <div class="best1" data-search="pepperoni pizza">
+      <img src="./imageswiggy/pepperoni pizza.jpg" class="card-img-top" alt="...">
+  <div class="best-body">
+    <h4 >pizza</h4>
+    <p >Spicy pepperoni slices with melted cheese and crispy crust</p>
+    </div>
+    <div class="oneline">
+    <h5><i class="fa-solid fa-indian-rupee-sign"></i>350</h5>
+    <a href="#" role="button" class="btn-solid theme-primary">+Add</a>
+    </div>
+    </div>
+
+    <div class="best1">
+    <img src="./imageswiggy/veg meals.jpg" class="card-img-top" alt="...">
+    <div class="best-body">
+    <h4 >Veg Meals</h4>
+    <p >Traditional South Indian meals with fresh, Authentic flavours</p>
+    </div>
+    <div class="oneline">
+    <h5><i class="fa-solid fa-indian-rupee-sign"></i>200</h5>
+    <a href="#" role="button" class="btn-solid theme-primary">+Add</a>
+    </div>
+    </div>
+
+    <div class="best1">
+    <img src="./imageswiggy/burger.avif" class="card-img-top" alt="...">
+    <div class="best-body">
+    <h4 >Burger</h4>
+    <p >Spicy slices with loaded cheese.</p>
+    </div>
+    <div class="oneline">
+    <h5><i class="fa-solid fa-indian-rupee-sign"></i>100</h5>
+    <a href="#" role="button" class="btn-solid theme-primary">+Add</a>
+    </div>
+    </div>
+
+    <div class="best1">
+    <img src="./imageswiggy/paneer-butter.jpg" class="card-img-top" alt="...">
+    <div class="best-body">
+    <h4 >Paneer Butter Masala</h4>
+    <p >Creamy, rich paneer curry with delicious buttery flavours</p>
+    </div>
+    <div class="oneline">
+    <h5><i class="fa-solid fa-indian-rupee-sign"></i>180</h5>
+    <a href="#" role="button" class="btn-solid theme-primary">+Add</a>
+    </div>
+    </div>
+
+<p id="noResults" class="d-none w-100 text-center">No matching food found.</p>
+</section>
+</div>
+
+<div class="text-center mt-5 d-none" id="goToCart">
+    <a class="btn btn-qb btn-qb-lg" href="cart.html">
+        <i class="fa-solid fa-bag-shopping"></i> Go to Cart <span id="goToCartInfo"></span></a>
+    </div>
+<!-- ======================footer====================================== -->
+<!-- <footer>
+  <div class="footer">
+    <img src="./imageswiggy/swiggy logo.jpg" alt="">
+    
+    <h5>Follow Us
+    <i class="fa-brands fa-facebook"></i>
+    <i class="fa-brands fa-instagram"></i>
+  <i class="fa-brands fa-youtube"></i>
+<i class="fa-brands fa-twitter"></i></h5>
+
+<h4>About</h4>
+<h4>Help</h4>
+<h4>Terms</h4>
+<h4>Privacy</h4>
+</div> -->
+
+  
+<!-- </footer>  -->
+ <!-- ========================================================== -->
+ <!-- FOOTER START -->
+<footer class="footer">
+  <div class="footer-main">
+    
+    <!-- Left Side - Logo -->
+    <div class="footer-brand">
+      <!-- <h2>⚡ QuickBite</h2> -->
+       <img src="./imageswiggy/swiggy logo.jpg" alt="">
+      <p>Hot food from your favourite<br>restaurants, delivered to your door in<br>minutes.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <!-- Explore -->
+    <div class="footer-col">
+      <h3>Explore</h3>
+      <a href="index.html">Home</a>
+      <a href="restaurants.html">Restaurants</a>
+      <a href="menu.html">Full Menu</a>
+      <a href="offers.html">Offers</a>
+    </div>
+
+    <!-- Account -->
+    <div class="footer-col">
+      <h3>Account</h3>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+      <a href="orders.html">My Orders</a>
+      <a href="cart.html">Cart</a>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <p>✉️ hello@swiggy.demo</p>
+      <p>📞 +91 93454 57112</p>
+    </div>
+
+  </div>
+
+  <hr class="footer-line">
+
+  <p class="footer-copy">© 2026 Swiggy.</p>
+</footer>
+<!-- FOOTER END -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/checkout.js"></script>
+<script src="js/login.js"></script>
+<script src="js/order.js"></script>
+<script src="js/signup.js"></script>
+
+
+</body>
+</html>
